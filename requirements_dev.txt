@@ -3,6 +3,6 @@ pip>=26.3,<26.4
 ruff==0.17.5
 certifi==2026.10.23
 charset-normalizer==3.5.2
-idna==3.20
+idna==3.22
 pytest==9.2.0
 pdoc==16.0.0
